@@ -1,0 +1,18 @@
+﻿# Sessao e cookies locais do navegador
+perfil_smods/
+
+# Backups, temporarios e diagnosticos locais
+backup_mods_*/
+_temp_downloads/
+_erros_download/
+
+# Arquivos de estado local
+cache_mods.json
+historico_atualizacoes.json
+pendentes_mods.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
